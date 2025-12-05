@@ -1,4 +1,4 @@
-![Plots Screenshot](images/Screenshot%202025-11-24%20165047.png)
+![Screenshot](images/Screenshot%202025-11-24%20165047.png)
 # 📘 Holistic Data Preparer -- README
 
 A complete end-to-end data preparation workflow for customer
